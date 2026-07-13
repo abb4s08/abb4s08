@@ -1,44 +1,64 @@
 <h1 align="center">Hi 👋, I'm Mohamed Abbas</h1>
 
+<h3 align="center">AI & Data Science Undergraduate | Aspiring AI Engineer</h3>
+
 <p align="center">
-AI & Data Science Undergraduate • Aspiring Full Stack Developer • AI Enthusiast
+Passionate about building intelligent systems through Machine Learning and Large Language Models.
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## 🚀 About Me
 
-- 🎓 AI & Data Science Undergraduate at Rajalakshmi Engineering College
-- 💡 Passionate about building software that solves real-world problems
-- 🚀 Learning by building projects and contributing to open source
-- 🌱 Always exploring new technologies
-
----
-
-## 🚀 Currently Working On
-
-- Full Stack Development
-- SQL & Database Design
-- Machine Learning & LLMs
-- Personal Projects & Open Source
+- 🎓 AI & Data Science Undergraduate
+- 🤖 Aspiring AI Engineer
+- 🌱 Currently learning Machine Learning, Deep Learning, and LLMs
+- 💡 Building practical AI projects to solve real-world problems
+- 📚 Always learning, experimenting, and improving
 
 ---
 
-## 🛠 Tech Stack
+## 🎯 Current Focus
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,c,html,css,javascript,git,github,vscode,mysql" />
+- 🧠 Machine Learning Fundamentals
+- 🤖 Large Language Models (LLMs)
+- 🐍 Python & SQL
+- 📊 Data Science
+- 🌍 Open Source Contributions
+
+---
+
+## 🛠️ Tech Stack
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=python,c,mysql,git,github,vscode,html,css,javascript"/>
+
 </p>
+
+---
+
+## 📈 Currently Building
+
+- 🤖 AI-powered applications
+- 📊 Machine Learning projects
+- 🔬 Exploring Generative AI
+- 🚀 Expanding my GitHub portfolio
 
 ---
 
 ## 📫 Connect With Me
 
-- 📧 **Email:** mohamedabb4s08@gmail.com
-- 💼 **LinkedIn:** www.linkedin.com/in/mohamedabbas08
+📧 **Email**  
+**mohamedabb4s08@gmail.com**
+
+💼 **LinkedIn**  
+**linkedin.com/in/mohamedabbas08**
 
 ---
 
 <p align="center">
-<i>"Learning. Building. Improving. Every day."</i>
+
+> *"Every expert was once a beginner who never stopped learning."*
+
 </p>
