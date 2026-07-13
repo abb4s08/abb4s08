@@ -53,7 +53,7 @@ Passionate about building intelligent systems through Machine Learning and Large
 **mohamedabb4s08@gmail.com**
 
 💼 **LinkedIn**  
-**linkedin.com/in/mohamedabbas08**
+**www.linkedin.com/in/mohamedabbas08**
 
 ---
 
