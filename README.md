@@ -1,4 +1,4 @@
-# Mohamed Abbas S
+![Mohamed Abbas S — Backend Development and Applied Machine Learning](./header.svg)
 
 AI & Data Science undergraduate. I build backend APIs with Python and FastAPI and apply machine learning to problems like short-term energy forecasting.
 
